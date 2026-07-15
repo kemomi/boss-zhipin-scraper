@@ -1,6 +1,5 @@
-# BOSS直聘爬虫 · 职位抓取工具 v2.0（Chrome CDP / 明文薪资）
+# BOSS直聘爬虫 · 职位抓取工具 v3.0（Chrome CDP / 明文薪资）
 
-> 🌐 English documentation: [README.en.md](./README.en.md)
 
 ![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
@@ -25,7 +24,7 @@
 
 ```bash
 # 1. 克隆 + 装依赖
-git clone https://github.com/eatmoreduck/boss-zhipin-scraper.git
+git clone https://github.com/kemomi/boss-zhipin-scraper.git
 cd boss-zhipin-scraper
 pip install -r requirements.txt          # 或 uv sync
 
@@ -74,7 +73,7 @@ python3 scripts/job_summary.py
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/eatmoreduck/boss-zhipin-scraper.git
+git clone https://github.com/kemomi/boss-zhipin-scraper.git
 cd boss-zhipin-scraper
 
 # 2. 复制到 Hermes skills 目录
@@ -90,18 +89,18 @@ cp scripts/job_summary.py ~/.hermes/skills/data-science/boss-zhipin-scraper/scri
 
 ```bash
 mkdir -p ~/.hermes/skills/data-science/boss-zhipin-scraper/scripts && \
-curl -sL https://raw.githubusercontent.com/eatmoreduck/boss-zhipin-scraper/master/SKILL.md \
+curl -sL https://raw.githubusercontent.com/kemomi/boss-zhipin-scraper/master/SKILL.md \
   -o ~/.hermes/skills/data-science/boss-zhipin-scraper/SKILL.md && \
-curl -sL https://raw.githubusercontent.com/eatmoreduck/boss-zhipin-scraper/master/scripts/boss_cdp_raw.py \
+curl -sL https://raw.githubusercontent.com/kemomi/boss-zhipin-scraper/master/scripts/boss_cdp_raw.py \
   -o ~/.hermes/skills/data-science/boss-zhipin-scraper/scripts/boss_cdp_raw.py && \
-curl -sL https://raw.githubusercontent.com/eatmoreduck/boss-zhipin-scraper/master/scripts/job_summary.py \
+curl -sL https://raw.githubusercontent.com/kemomi/boss-zhipin-scraper/master/scripts/job_summary.py \
   -o ~/.hermes/skills/data-science/boss-zhipin-scraper/scripts/job_summary.py
 ```
 
 ### 方式 3：hermes skills install（需网络直连 GitHub）
 
 ```bash
-hermes skills install https://raw.githubusercontent.com/eatmoreduck/boss-zhipin-scraper/master/SKILL.md --category data-science
+hermes skills install https://raw.githubusercontent.com/kemomi/boss-zhipin-scraper/master/SKILL.md --category data-science
 ```
 
 > 注意：此方式依赖 hermes 进程能直接访问 GitHub，如果遇到超时或连接失败，请使用方式 1 或 2。
@@ -123,7 +122,7 @@ ls ~/.hermes/skills/data-science/boss-zhipin-scraper/scripts/job_summary.py
 
 ```bash
 # 1. 克隆 + 安装依赖
-git clone https://github.com/eatmoreduck/boss-zhipin-scraper.git
+git clone https://github.com/kemomi/boss-zhipin-scraper.git
 cd boss-zhipin-scraper
 pip install -r requirements.txt
 
@@ -266,4 +265,4 @@ MIT
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=eatmoreduck/boss-zhipin-scraper&type=Date)](https://star-history.com/#eatmoreduck/boss-zhipin-scraper&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=kemomi/boss-zhipin-scraper&type=Date)](https://star-history.com/#kemomi/boss-zhipin-scraper&Date)
